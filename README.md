@@ -1,37 +1,30 @@
-# Tejaswa Sharma (Tejas)
+# Tejaswa Sharma
 
-**Data & Reporting Analytics** — Gurugram, India
+I'm a data analyst in Gurugram. I turn messy finance and sales data into answers people can act on, with SQL, Python and AI.
 
-[![Email](https://img.shields.io/badge/Email-tejas4067%40gmail.com-informational)](mailto:tejas4067@gmail.com)
-[![Website](https://img.shields.io/badge/Website-t3jas.com-black)](https://t3jas.com)
-[![Work Portfolio](https://img.shields.io/badge/Portfolio-work.t3jas.com-black)](https://work.t3jas.com)
+[t3jas.com](https://t3jas.com) · [Kaggle](https://www.kaggle.com/tejaswasharma) · [LinkedIn](https://linkedin.com/in/t3jas) · [Blog](https://blog.t3jas.com)
 
-## About
+## Analysis you can read and run
 
-I work in reporting & data analytics — building the reconciliation pipelines, internal platforms, and leadership dashboards that keep finance operations running, and automating away the manual parts wherever I can.
+| Question | Method |
+|---|---|
+| [Do Amazon shoppers come back to your product, or just the category?](https://www.kaggle.com/code/tejaswasharma/amazon-shoppers-loyal-to-product-or-category) | Cohorts in SQL, on 1.85 million purchases |
+| [When is the best time to be outside in Delhi and Gurgaon?](https://www.kaggle.com/code/tejaswasharma/best-time-to-be-outside-in-delhi-and-gurgaon) | Public air quality readings |
+| [Did the email cause the sale?](https://www.kaggle.com/code/tejaswasharma/did-the-email-cause-the-sale-incrementality) | A randomised experiment |
+| [Which invoices will be paid late?](https://www.kaggle.com/code/tejaswasharma/late-payment-risk-without-data-leakage) | A risk model that never sees the future |
+| [Which part of the sales pipeline is real?](https://www.kaggle.com/code/tejaswasharma/which-part-of-the-sales-pipeline-is-real) | Deal ageing and a tested forecast |
+| [How do you match invoices when the numbers don't match?](https://www.kaggle.com/code/tejaswasharma/matching-invoices-when-numbers-don-t-match) | Step-by-step matching and scoring |
 
-**Selected work:**
+There are also [tools you can play with](https://t3jas.com/work/), from how far the metro gets you in an hour to how big the GTA 6 map really is.
 
-- Built a GST reconciliation engine with a four-stage matching pipeline — exact match → alias rules → multi-signal scoring → orphan classification
-- Built and maintain an internal project-tracking platform used by 40+ people
-- Own the Power BI semantic layer behind leadership reporting
-- Shipped a receivables ageing dashboard reconciling AR across two accounting systems for a multi-entity business
+## Code you can run
 
-I also build analytics side projects on my own time (cohort retention / LTV modeling, a receivables-risk model, a finance-ops automation platform), and produce electronic music.
+- **[zepto-expense-workspace](https://github.com/tejasmakesmusic/zepto-expense-workspace)** reads your grocery invoices, checks them against your orders and helps you split the bill. Try it with invented orders, no account needed.
+- **[bms-django-project](https://github.com/tejasmakesmusic/bms-django-project)** keeps clients, invoices and stock in a small Django app.
 
-## Tech stack
+## What I use
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
-![dbt](https://img.shields.io/badge/dbt-FF694B?logo=dbt&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?logo=apacheairflow&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-
-## Get in touch
-
-Reach me at [tejas4067@gmail.com](mailto:tejas4067@gmail.com) or through [t3jas.com](https://t3jas.com).
+- **Analysis:** SQL (PostgreSQL, MySQL, BigQuery, DuckDB), Python, Excel
+- **Statistics:** SciPy, statsmodels, scikit-learn
+- **Reporting:** Power BI, Tableau, Looker Studio
+- **AI:** Claude API, Claude Code, Codex
