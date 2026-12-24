@@ -19,6 +19,7 @@ There are also [tools you can play with](https://t3jas.com/work/), from how far 
 
 ## Code you can run
 
+- **[data-workflow-guides](https://github.com/tejasmakesmusic/data-workflow-guides)** explains twenty everyday data jobs, from matching invoices to monthly reports. Each one ends with a prompt that builds it on invented data.
 - **[zepto-expense-workspace](https://github.com/tejasmakesmusic/zepto-expense-workspace)** reads your grocery invoices, checks them against your orders and helps you split the bill. Try it with invented orders, no account needed.
 - **[bms-django-project](https://github.com/tejasmakesmusic/bms-django-project)** keeps clients, invoices and stock in a small Django app.
 
